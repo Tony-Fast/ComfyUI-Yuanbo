@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-yuanbo"
+description = "Call 20+ cloud AI video & image models directly inside ComfyUI (MiniMax H3, Seedance 2.6, Kling 4.5, Google Veo 3.1, Wan 3.0, GPT Image 2.6, Nano Banana 3) plus cloud 2x video upscale & subtitle removal. Pay-as-you-go with 100% auto-refund on failed jobs."
+version = "1.0.0"
+license = { file = "LICENSE" }
+dependencies = ["Pillow>=9.5.0", "numpy>=1.23.0"]
+
+[project.urls]
+Repository = "https://github.com/Tony-Fast/ComfyUI-Yuanbo"
+Homepage = "https://yuanboai.pro"
+
+[tool.comfy]
+PublisherId = "tony-fast"
+DisplayName = "Yuanbo AI Multimodal Video & Image Nodes (MiniMax H3 / Seedance 2.6 / Kling 4.5 / Veo 3.1)"
+Icon = "https://yuanboai.pro/brand/yuanbo-logo.png"
