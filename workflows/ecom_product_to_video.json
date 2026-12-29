@@ -1,0 +1,60 @@
+{
+  "last_node_id": 3,
+  "last_link_id": 2,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "YuanboImageGen",
+      "pos": [120, 180],
+      "size": [340, 220],
+      "widgets_values": [
+        "极简磨砂香氛瓶静置于深色火山岩微涟漪水面，暖金侧逆光勾勒玻璃倒角高光，商业棚拍实景质感",
+        "gpt-img-2.6",
+        "9:16",
+        "1k",
+        "",
+        "https://yuanboai.pro"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "YuanboVideoGen",
+      "pos": [540, 160],
+      "size": [360, 280],
+      "inputs": [
+        { "name": "first_frame", "type": "IMAGE", "link": 1 }
+      ],
+      "widgets_values": [
+        "35mm 微距镜头匀速半环绕推近至瓶身特写落幅，水面微光闪烁，自然棚拍质感",
+        "h3",
+        "480p",
+        6,
+        "9:16",
+        true,
+        false,
+        "",
+        "https://yuanboai.pro"
+      ]
+    },
+    {
+      "id": 3,
+      "type": "YuanboVideoTools",
+      "pos": [980, 180],
+      "size": [320, 150],
+      "inputs": [
+        { "name": "video_input", "type": "STRING", "link": 2 }
+      ],
+      "widgets_values": [
+        "upscale_2x",
+        "",
+        "",
+        "https://yuanboai.pro"
+      ]
+    }
+  ],
+  "links": [
+    [1, 1, 0, 2, 0, "IMAGE"],
+    [2, 2, 0, 3, 0, "STRING"]
+  ],
+  "version": 0.4
+}
